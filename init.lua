@@ -1,7 +1,7 @@
 local home = os.getenv("HOME")
 
 vim.o.background = "dark"
-vim.cmd("colorscheme retrobox")
+require("syntax_highlight").setup()
 
 CS = {
   indent_level = 2
