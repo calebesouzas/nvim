@@ -1,3 +1,3 @@
-vim.treesitter.start()
+-- vim.treesitter.start()
 
 vim.cmd("set list")
